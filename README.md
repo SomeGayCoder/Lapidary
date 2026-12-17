@@ -1,137 +1,104 @@
-# KAGIC
+# KAGIC: Lapidary
 *The Steven Universe mod that adamantly denies it is a Steven Universe mod.* KAGIC adds machines that inject an essence into the ground that engenders magical beings called "gems" by transmuting the blocks around. These gems appear in a variety of ways and can be commanded to do a variety of tasks based on these blocks, called "cruxes."
 
-## Features
-* Injectors, machines that inject essence into the ground, which turns into a gem.
-* Drained Blocks, blocks that are left behind after a gem is created and emerges from the ground.
-    * Comes in up to 4 colors based on biome temperature.
-    * Drained blocks spread across wood, killing trees.
-    * Drained blocks can be eroded and enriched back into dirt.
-* Drain Lilies, flowers that drain the world around them and spread.
-* Magic Moss, toxic sludge that expands in water and has pink blossoms.
-* Wailing Stone, block that attracts nearby gems when activated.
-* Carbonite, multipurpose block that comes in 16 colors.
-    * Powered Carbonite becomes indestructible when powered.
-    * Holographic Carbonite becomes intangible when powered.
-    * Decorative Carbonite features various designs.
-* Gem Shards, harvested from Drain Lilies and Moss Blooms to enchant items.
-* Gem Dust, created from shards, used as dye.
-* Bubbles, created by gems and used to transport items and entities.
-
 ## Plans
-* Tape Path, used to arrange Injectors and follow a specific path.
-* Entry Stele, used to pinpoint an exact spot an Injector should inject.
-* Exit Flag, used to pinpoint the level a gem seed should inject and emerge from.
-* Base Loader, block that loads Injectors with gem seeds.
-* Remote Activator, block that activates or deactivates nearby Injectors.
-* Wailing Rail, specialized rail that attracts gems for easier transportation.
-* Warp Pad, teleportation system for interconnecting far-apart colonies.
-* Color Sensor, block that releases a redstone signal when around a certain color gem.
-* Facet Scanner, block that releases a redstone signal when around a specific gem.
-* Storage Unloader, block that removes items from gem inventories.
-* Storage Loader, block that adds items to gem inventories.
-* Gem Sorter, block that sorts gems into different chests by color.
-    * 5 chests - Red/Orange, Yellow/Green, Blue/Violet, Black/White, Non-Gems
-    * 4 chests - Red/Orange, Yellow/Green, Blue/Violet, Black/White, drops Non-Gems
-    * 3 chests - Red/Orange/Yellow, Green/Blue/Violet, Black/White, drops Non-Gems
-    * 2 chests - Red/Orange/Yellow/White, Green/Blue/Violet/Black, drops Non-Gems
-    * 1 chests - Red/Orange/Yellow/White/Green/Blue/Violet/Black, drops Non-Gems
-* Gem Dispatcher, block that poofs nearby gems for easier transportation.
-* Gem Grinder, block that cracks, shatters, and powderizes gems.
-* Gem Reactors, block that slowly destroys gems and converts them into energy.
-* Crystal Chandelier, block that emits status effects based on the shards dangling from it.
-* Ruby, small, pyrokinetic soldier gem that attack in groups and can combine into one large entity.
-* Peridot, studious gem with a diverse range of interests ranging from agriculture to geology.
-* Sapphire, prophetic gem with the ability to see forward in the future and tell you what will happen.
-* Quartzes, a family of tall, barrelling, and intimidating warrior gems:
-    * Amethyst, Carnelian, and Jasper are normal warrior gems with no special powers.
-    * Citrines fight with power and tenacity at night but lose it when exposed to the sun.
-    * Rose Quartzes are able to "give up health" to heal their peers.
-    * Agates are colorful gems that have an imposing stare that turn mobs away.
-* Topaz, powerful gem that comes in yellow, pink, and blue, and can transport entities in its arms.
-* Nephrite, inspector gem designed to scout out and neutralize hazards in unknown areas.
-* Mother of Pearl, caring gem that has a craving for sand, which it uses to produce Pearls.
-* Pearl, multicolored gem that acts as a second inventory and picks up dropped items.
-    * Ender Pearl, a mysterious gem variety that can teleport players and items.
-* Lapis Lazuli, flying gem that can water your crops and transport you across far distances.
-* Bismuth, bustling blacksmith gem that arms gems and players and fixes armor and tools.
-* Rutiles, red gem that explores caves and places torches where ores should be.
-* Garnets, a family of taller, stout commander gems that disarm opponents and claim trophies:
-    * Hessonite and Pyrope can teleport to dodge attacks.
-    * Demantoids and Melanite apply poison and blindness to disable opponents.
-* Zircon, colorful booksmart gem that can enchant items and books.
-* Aquamarine, flying blue gem that goes off on hunting expeditions and bring back loot.
-* Emerald, tall green gem that goes off on trading expeditions and bring back loot.
-* Jade, colorful dancer gems that relish nearby players and gems with buffs when music plays.
-* Watermelon Tourmaline, tall green and pink gem that can blow massive blasts of air at enemies.
-* Snowflake Obsidian, large black and white gem that harvests resources and ores.
-* Larimar, short blue gem that gives enemies a bad time with snowmen and snowballs.
-* Kunzite, purple gem that is immune to arrows and helps animals breed and grow faster.
-* Hiddenite, green gem that is immune to arrows and makes nearby plants grow faster.
-* Coral, one-eyed gem that hunts, farms, and forages for food and is immune to arrows.
-* Desert Glass, green tiny gem that erects sand pillars around herself and enemies.
-* The Crystal Gems, a group of 4 gems that convert your gems and destroy your base.
-    * Lead by Rose Quartz, the alter ego of Pink Diamond, and Pearl.
-    * Appears randomly to protect villagers, the planet, and defeat corrupted gems.
-    * Different members have different powers and conversion success:
-        * Rose Quartz converts all gems, heals cracked gems, and instantly poofs gems.
-        * Pearl defends Rose Quartz's weak points and converts accessorial gems.
-        * Bismuth converts utilitary gems and shatters gems she defeats.
-        * Garnet converts closeted fusions and tells the members when to leave.
-        * Amethyst appears when Bismuth disappears, she converts fighter gems.
-    * Converted rebel gems stay behind and spy or leave and return in the next raid.
-    * Raids eventually stop when gems have no reason to rebel.
-    * When raids stop, Rose Quartz disappears and is replaced by Steven.
-* The Jam Buds, the son of a rebel leader and his human friend.
-    * Steven randomly appears, socializes with gems, boosts morale, and heals gems.
-    * Connie follows Steven when she's in town. Her sword instantly poofs gems.
-    * The Crystal Gems don't appear unless Steven is under attack.
-    * Stevonnie appears as a second line of defense before The Crystal Gems.
-* Cluster Experiments and Hand Ships replace raids after Steven appears.
-* Gem Bursts, the product of a gem failing to emerge, creating a violent maelstrom of sound and fire.
-* Pebbles, a byproduct of gem production that craft and steal random items.
+### Universal Gem Information
+* Variation
+  * Gemstone Placement - Where on the body the gem is located
+  * Outfit - The outfit a gem wears, sometimes designed around revealing the gemstone itself
+  * Outfit Color - The color of the outfit they wear, usually based around who they serve or the color of the gem they are
+  * Insignia - A shape that indicates the alignment of a gem
+  * Insignia Color - The color of the insignia
+  * Hairstyle - The style of hair worn by the gem
+* Perfection
+  * Some gems are perfect, they are the pinnacle of their gem type which gives them additional benefits compared to others of their type
+* Defectivity
+  * Some gems are off-color, they contain defectivities based on the environment they were made in, or simply from production errors
+  * Off-Color - The gem comes out the wrong color
+  * Overcooked - The gem comes out as a runt
+  * Undercooked - The gem comes out malnourished
+  * Misfaceted - The gem comes out correct, but the gemstone itself has incorrect faceting
+  * Twinning - The gem ends up forming as conjoined with another gem of the same type
+    * Twinning can only occur with Rutiles, Spinels, and Quartzes when it comes to gems from Steven Universe
+* Standard Powers
+  * Bubbling - Gems can create bubbles to send items back to their spawn
+  * Poofing - Gems can revert into their gemstones to be carried more compactly
+  * Reforming - Gems can come out of their gemstones with full health and ready to continue serving
+  * Fusion - Gems can fuse together to form more powerful combinations
+  * Glowing? - (Depends on feasability) add a glowing effect around gems when in dark spaces if the user has OptiFine
+  * Gem Storage - Gems can store items in their gems, though most gems will have limited storage outside of Pearls
+  * Gem Weapons - Forgeable weapons that can be assigned to a gem and enhance their combat abilities
+* Gemstones
+  * Poofing and Reforming - Gemstones hold all of the data of a gem, allowing them to poof and reform infinitely
+  * Cracking - A gemstone can crack if it undergoes a lot of focused and intentional damage, causing the gem's form to disrupt
+  * Shattering - A gemstone can be turned into shards that can reform as body parts
+  * Twinning - When a gem twins, their resulting gemstone showcases this deformity, unlike other defectivities
+
+### Gem Technology
+* Injectors
+  * Crystal Core
+  * Incubation Chamber
+  * Drill
+* Warp Pads
+  * Warp Pad Core
+* Galaxy Warp Pads
+  * Galaxy Warp Pad Core
+* Limb Enhancers
+* Rejuvenators
+* Destabilizers
+* Clams
+* Palanquin
+* Ships
+  * Star Skipper
+  * Roaming Eye
+  * Sun Incinerator
+
+### Gems (hierarchy order from bottom to top)
+* Pebble - The byproduct gem which can repair leather armor but cannot do much else
+* Ruby - The private gem which is a weak soldier but is very bountiful
+* Obsidian - The trench gem which builds trenches quickly but is not good for intense terraforming
+* Rutile - The planetary scout gem which finds suitable spots for a Kindergarten
+* Bismuth - The construction and armory gem which can build weapons or buildings
+* Bixbite - The carving gem which can act as a stonecutter or wood stripper
+* Peridot - The technician gem which can repair technology or keep it running
+* Quartz - The soldier gem which has immense resilience, capable of high speeds and power
+  * Agate - The captain gem which leads other quartzes
+* Nephrite - The army intelligence gem which can scout planets to learn about any sentient life on it
+* Chrysocolla - The logkeeper gem which can tell you if a gem is thinking of rebelling
+* Zircon - ???
+* Tourmaline - The wind gem which can use powerful gusts of wind to fight enemies or quickly get rid of sand, dirt, gravel, or clay
+* Lapis Lazuli - The oceanic gem which can use water to terraform
+* Spodumene - The oceanic traveler gem which can swim quickly to find suitable places for Pearl production
+* Larimar - The sculptor gem which can create sculptures of ice
+* Topaz - The burly gem which is known for its lack of speed but intense punch
+* Jade - The dancing gem which can provide special potion effects when you are near it
+* Spinel - The jester gem which can entertain gems and keep them from rebelling
+* Aquamarine - The errand running gem which can find specific gems or items
+* Emerald - The head pilot gem which can lead fleets of gems
+* Garnet - The general gem which can lead armies of gems
+* Morganite - The designer gem which can create special technology and customize gems
+* Sapphire - The prophetic gem which provides potion effects and luck
+
+### Pearls
+Pearls are not part of the main gem list as they have many substantial deviations from other gems
+#### Creation
+Pearls are made through Clams which are filled with minerals, a gem base, and White Essence, before releasing a pure white Pearl.
+#### Customization
+Upon summoning a Pearl with no data attached to it, you are able to customize it's outfit, hair, color, etc.
+#### Powers
+* Storage - Pearls have intense amounts of storage
+* Holograms - Pearls can create holograms used for allowing other gems to practice battling
+#### Usage
+Pearls in the show are used as property, as such they are able to be assigned to any gem as a reward or to assist them, while an unassigned Pearl automatically follows around the player.
+
+### Fusions
+Still deciding how fusions will work
 
 ## Downloads
-Check our [releases page](https://github.com/kagic/KE2/releases) for downloads.
+Check the releases section for new version to download.
 
 ## Issues
-1. Collect any helpful logs, screenshots, or snippets.
-2. Report issues to our [issue tracker.](https://github.com/kagic/KE2/issues)
-3. Ask for help in our [Discord.](https://discord.gg/MwEuu9x)
+Collect screenshots, crash logs, or any information on what happened to cause an issue, then report it to our Issues tab.
 
-## Discord
-The Discord server is a place to collaborate, learn, showcase, and discuss the development of KAGIC, download the latest releases, communicate with the community, report bugs and ask for and provide help and support.
-Click [here](https://discord.gg/MwEuu9x) to join.
-
-## Development
-### Prerequisites
-2. JDK 8 - [Download.](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-3. Git - [Download.](https://git-scm.com/downloads)
-
-### Setup
-1. Install the above prerequisites.
-2. Run command: `git clone https://github.com/kagic/KE2.git`
-3.  repository folder, run: `.\gradlew setupDecompWorkspace`
-4. Run `.\gradlew eclipse` or `.\gradlew idea` depending on your IDE.
-5. KAGIC is now installed.
-
-### Build
-1. Go to the directory of your repository.
-2. Run command: `.\gradlew build`
-3. Find `KAGIC-x.jar` in the `build/lib` folder.
-4. KAGIC has been built for distribution.
-
-### Testing
-1. Go to the directory of your repository.
-2. Run `.\gradlew runClient` to play on the modded client.
-3. Run `.\gradlew runServer` to start a modded server.
-
-### Contribute
-1. Fork, install, and setup KAGIC on your machine.
-2. Write code with comments for increased legibility.
-3. Summarize any changes for future pull requests.
-
-## Legal Disclaimer
-"Steven Universe" and all related characters and elements are trademarks of Cartoon Network. Past versions contained multiple soundtracks composed by "Aivi & Surasshu", as of April 20th, 2019, future versions of KAGIC will no longer contain these soundtracks.
-
-"The KAGIC Team" ("akrivus#1337", "taaffeite#1748", "Seartisian#8944", "Lattie#0575", "Tourmaline-Iris#8832", "Joel#0215") will not accept profit in the distribution of "KAGIC" and its source code and derivatives.
+## DISCLAIMER - Minecraft 1.13+
+This project was programmed for Minecraft Forge 1.12.2, which was right before much of Minecraft's code was refactored in future updates. Without major support or another total rewrite, it would not be possible to update to any other version of Minecraft. If the mod did receive updates to future Minecraft versions, it would be shifted to NeoForge or Fabric as a loader instead of Forge.
