@@ -1,5 +1,5 @@
-# KAGIC: Lapidary
-*The Steven Universe mod that adamantly denies it is a Steven Universe mod.* KAGIC adds machines that inject an essence into the ground that engenders magical beings called "gems" by transmuting the blocks around. These gems appear in a variety of ways and can be commanded to do a variety of tasks based on these blocks, called "cruxes."
+# Lapidary
+Lapidary is a Minecraft mod based on old programming from KAGIC, KAGIC Era 2, and Amalgam, in an attempt to create a fully finished iteration of a Steven Universe mod. This mod will likely remain here exclusively until it is finished or is in a playable state. This mod will only contain original or Steven Universe assets upon release, none of the assets released will be created by a former member of KAGIC, only the programming will be used as the copyright licenses (MIT and GPL 3.0) allows such to happen.
 
 ## Plans
 ### Universal Gem Information
