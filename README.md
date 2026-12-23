@@ -1,8 +1,20 @@
 # Lapidary
 Lapidary is a Minecraft mod based on old programming from KAGIC, KAGIC Era 2, and Amalgam, in an attempt to create a fully finished iteration of a Steven Universe mod. This mod will likely remain here exclusively until it is finished or is in a playable state. This mod will only contain original or Steven Universe assets upon release, none of the assets released will be created by a former member of KAGIC, only the programming will be used as the copyright licenses (MIT and GPL 3.0) allows such to happen.
 
+## Features
+* Injection Mix - A craftable mix that dictates the gem you're injecting
+* Gem Seeds - A block that overtime becomes the gem you've injected
+
 ## Plans
 Not everything listed is going to be added, a lot of this is just trying to figure out what is present in the show versus what is possible in Minecraft.
+
+### Injection Plans
+1. Craft an injector
+2. Craft an injection mix (4 Diamond essences, two minerals, an item to represent the gem's element, two items to represent their role)
+3. Place injection mix in an injector
+4. Inject the mix
+5. The mix places a gem seed that will pop out the given gem and then randomly assign all of their other attributes.
+
 ### Universal Gem Information
 * Variation
   * Gemstone Placement - Where on the body the gem is located
