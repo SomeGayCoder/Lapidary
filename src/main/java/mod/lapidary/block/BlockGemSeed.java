@@ -3,6 +3,8 @@ package mod.lapidary.block;
 import java.util.Random;
 
 import mod.lapidary.entity.EntityGem;
+import mod.lapidary.injection.GemSpawnData;
+import mod.lapidary.injection.InjectorResult;
 import net.minecraft.block.Block;
 import net.minecraft.block.material.MapColor;
 import net.minecraft.block.material.Material;
@@ -19,9 +21,10 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 public class BlockGemSeed extends Block {
 	public static final PropertyInteger AGE = PropertyInteger.create("age", 0, 3);
-	private Class<? extends EntityGem> gem;
+	private EntityGem gem;
+	private GemSpawnData data;
 	
-	public BlockGemSeed(Class<? extends EntityGem> gemling, String name) {
+	public BlockGemSeed(EntityGem gemling, String name) {
 		super(Material.ROCK, MapColor.RED);
 		this.gem = gemling;
 		this.setResistance(1000.0F);
@@ -34,17 +37,17 @@ public class BlockGemSeed extends Block {
 	@Override
 	public void randomTick(World worldIn, BlockPos pos, IBlockState state, Random random) {
 		super.randomTick(worldIn, pos, state, random);
-		Class<? extends EntityGem> gemling = this.gem;
+		EntityGem gemling = this.gem;
 		this.age(worldIn, pos, state, random, gemling);
 	}
 	
-	public void age(World worldIn, BlockPos pos, IBlockState state, Random rand, Class<? extends EntityGem> gem) {
+	public void age(World worldIn, BlockPos pos, IBlockState state, Random rand, EntityGem gem) {
 		if (worldIn.getBlockState(pos).getValue(BlockGemSeed.AGE) < 3) {
 			worldIn.setBlockState(pos, state.cycleProperty(BlockGemSeed.AGE));
 		} else {
 			this.gem = gem;
-			//InjectorResult result = InjectorResult.create(worldIn, pos, gem, true);
-			//result.generate(worldIn);
+			InjectorResult result = InjectorResult.create(worldIn, pos, gem, true, this.data.getOwner(), this.data.getColor());
+			result.generate(worldIn);
 		}
 	}
 	
