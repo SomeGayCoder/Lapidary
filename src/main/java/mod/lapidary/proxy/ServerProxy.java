@@ -1,5 +1,34 @@
 package mod.lapidary.proxy;
 
-public class ServerProxy extends CommonProxy {
+import net.minecraftforge.fml.common.event.FMLInitializationEvent;
+import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
+import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
+
+public class ServerProxy implements CommonProxy {
+
+	@Override
+	public void preInit(FMLPreInitializationEvent e) {
+		
+	}
+
+	@Override
+	public void init(FMLInitializationEvent e) {
+		
+	}
+
+	@Override
+	public void postInit(FMLPostInitializationEvent e) {
+		
+	}
+
+	@Override
+	public boolean isClient() {
+		return false;
+	}
+
+	@Override
+	public boolean isServer() {
+		return true;
+	}
 
 }

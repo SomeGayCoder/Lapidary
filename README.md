@@ -43,7 +43,7 @@ Not everything listed is going to be added, a lot of this is just trying to figu
   * Gem Weapons - Forgeable weapons that can be assigned to a gem and enhance their combat abilities
 * Gemstones
   * Poofing and Reforming - Gemstones hold all of the data of a gem, allowing them to poof and reform infinitely
-  * Cracking - A gemstone can crack if it undergoes a lot of focused and intentional damage, causing the gem's form to disrupt
+  * Cracking - A gemstone can crack if it undergoes a lot of focused and intentional damage, causing the gem's form to disrupt. The gem will be unable to open storage.
   * Shattering - A gemstone can be turned into shards that can reform as body parts
   * Twinning - When a gem twins, their resulting gemstone showcases this deformity, unlike other defectivities
 
@@ -106,6 +106,9 @@ Pearls in the show are used as property, as such they are able to be assigned to
 
 ### Fusions
 Still deciding how fusions will work
+
+### Gem Raids
+Seeing as you're the direct opponent to both the Diamond Authority and the Crystal Gems, you can be attacked by fleets from the rebellion or the Diamond Authority. 
 
 ## Downloads
 Check the releases section for new version to download.
