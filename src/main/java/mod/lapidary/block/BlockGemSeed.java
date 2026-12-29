@@ -21,10 +21,10 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 public class BlockGemSeed extends Block {
 	public static final PropertyInteger AGE = PropertyInteger.create("age", 0, 3);
-	private EntityGem gem;
+	public Class <? extends EntityGem> gem;
 	private GemSpawnData data;
 	
-	public BlockGemSeed(EntityGem gemling, String name) {
+	public BlockGemSeed(Class <? extends EntityGem> gemling, String name) {
 		super(Material.ROCK, MapColor.RED);
 		this.gem = gemling;
 		this.setResistance(1000.0F);
@@ -37,11 +37,11 @@ public class BlockGemSeed extends Block {
 	@Override
 	public void randomTick(World worldIn, BlockPos pos, IBlockState state, Random random) {
 		super.randomTick(worldIn, pos, state, random);
-		EntityGem gemling = this.gem;
+		Class <? extends EntityGem> gemling = this.gem;
 		this.age(worldIn, pos, state, random, gemling);
 	}
 	
-	public void age(World worldIn, BlockPos pos, IBlockState state, Random rand, EntityGem gem) {
+	public void age(World worldIn, BlockPos pos, IBlockState state, Random rand, Class <? extends EntityGem> gem) {
 		if (worldIn.getBlockState(pos).getValue(BlockGemSeed.AGE) < 3) {
 			worldIn.setBlockState(pos, state.cycleProperty(BlockGemSeed.AGE));
 		} else {

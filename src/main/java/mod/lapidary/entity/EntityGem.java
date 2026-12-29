@@ -27,6 +27,8 @@ import net.minecraft.inventory.IInventory;
 import net.minecraft.inventory.IInventoryChangedListener;
 import net.minecraft.inventory.InventoryBasic;
 import net.minecraft.item.ItemStack;
+import net.minecraft.nbt.NBTTagCompound;
+import net.minecraft.nbt.NBTTagList;
 import net.minecraft.network.datasync.DataParameter;
 import net.minecraft.network.datasync.DataSerializers;
 import net.minecraft.network.datasync.EntityDataManager;
@@ -73,6 +75,9 @@ public class EntityGem extends EntityCreature implements INpc, IEntityOwnable, I
 	
 	// Most gems have a crack counter of 100-ish. Some gems take less or more to crack.
 	public int maxCrackLimit;
+	
+	public float gemHeight = this.height;
+	public float gemWidth = this.width;
 	
 	public InventoryBasic gemStorage;
 	public InvWrapper gemStorageHandler;
@@ -143,15 +148,69 @@ public class EntityGem extends EntityCreature implements INpc, IEntityOwnable, I
 	}
 	
 	@Override
-	public void writeSpawnData(ByteBuf buffer) {
-		// TODO Setters
+	public void writeEntityToNBT(NBTTagCompound compound) {
+		super.writeEntityToNBT(compound);
 		
+		compound.setInteger("GemAlignment", this.getGemAlignment());
+		
+		if (this.getGemUniqueID() != null) {
+			compound.setString("GemUniqueID", this.getGemUniqueID().toString());
+		}
+		if (this.getLeader() != null) {
+			compound.setString("GemLeaderID", this.getLeader().toString());
+		}
+		
+		compound.setInteger("InsigniaColor", this.getInsigniaColor());
+		compound.setInteger("OutfitColor", this.getOutfitColor());
+		compound.setInteger("HairColor", this.getHairColor());
+		compound.setInteger("SkinColor", this.getSkinColor());
+		
+		compound.setInteger("OutfitStyle", this.getOutfitStyle());
+		compound.setInteger("HairStyle", this.getHairStyle());
+		
+		compound.setInteger("GemPosition", this.getGemPosition());
+		compound.setInteger("GemCracking", this.getGemCrack());
+		
+		compound.setBoolean("OffColor", this.getOffColor());
+		compound.setBoolean("Pefect", this.getPerfect());
+		compound.setBoolean("Cracked", this.getCracked());
+		
+		this.createInventory();
+		NBTTagList inventory = compound.getTagList("Inventory", 10);
+		for (int i = 0; i < inventory.tagCount(); ++i) {
+			NBTTagCompound tag = inventory.getCompoundTagAt(i);
+			int s = tag.getByte("Slot") & 255;
+			if (s >= 0 && s < this.gemStorage.getSizeInventory()) {
+				this.gemStorage.setInventorySlotContents(s, new ItemStack(tag));
+			}
+		}
 	}
 
 	@Override
-	public void readSpawnData(ByteBuf additionalData) {
-		// TODO Getters
+	public void readEntityFromNBT(NBTTagCompound compound) {
+		super.readEntityFromNBT(compound);
 		
+		this.setGemAlignment(compound.getInteger("GemAlignment"));
+		
+		if (compound.hasKey("GemUniqueID")) {
+			this.setGemUniqueID(UUID.fromString(compound.getString("GemUniqueID")));
+		}
+		if (compound.hasKey("GemLeaderID")) {
+			this.setLeader(UUID.fromString(compound.getString("GemLeaderID")));
+		}
+		
+		
+	}
+	
+	@Override
+	public void writeSpawnData(ByteBuf buffer) {
+		buffer.writeFloat(this.width);
+		buffer.writeFloat(this.height);
+	}
+	
+	@Override
+	public void readSpawnData(ByteBuf buffer) {
+		this.setSize(buffer.readFloat(), buffer.readFloat());
 	}
 	
 	@Override
@@ -273,6 +332,24 @@ public class EntityGem extends EntityCreature implements INpc, IEntityOwnable, I
 	/*
 	 * Storage
 	 */
+	
+	private void createInventory() {
+		InventoryBasic inventory = this.gemStorage;
+		this.gemStorage = new InventoryBasic("inventory", false, this.getMaxInventorySlots());
+		if (inventory != null) {
+			inventory.removeInventoryChangeListener(this);
+			for (int i = 0; i < this.gemStorage.getSizeInventory(); ++i) {
+				ItemStack stack = inventory.getStackInSlot(i);
+				this.gemStorage.setInventorySlotContents(i, stack.copy());
+			}
+		}
+		this.gemStorage.addInventoryChangeListener(this);
+		this.gemStorageHandler = new InvWrapper(this.gemStorage);
+	}
+	
+	public int getMaxInventorySlots() {
+		return this.storageSlots;
+	}
 
 	@Override
 	public void onInventoryChanged(IInventory invBasic) {
